@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: SC_PurchaseOrder_Utils_02
+Bundle-SymbolicName: SC_PurchaseOrder_Utils_02
+Bundle-Version: 1.0.1
+SAP-BundleType: ScriptCollection
+SAP-NodeType: IFLMAP
+Import-Package: org.osgi.framework
+Provide-Capability: scriptcollection.SC_PurchaseOrder_Utils_02;version:V
+ ersion="1.0.1"
+Origin-Bundle-Name: SC_PurchaseOrder_Utils_02
+Origin-Bundle-SymbolicName: SC_PurchaseOrder_Utils_02
+
