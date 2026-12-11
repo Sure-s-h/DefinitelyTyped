@@ -1,0 +1,13 @@
+
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://releaseowl.com/po" targetNamespace="http://releaseowl.com/po">
+   <xsd:include schemaLocation="dt://schema?key=ExchangeFaultData|ExchangeFaultData_75f749241655245f4d689f96d3c5172b" />
+   <xsd:include schemaLocation="dt://schema?key=DT_PurchaseOrder|DT_PurchaseOrder" />
+   <xsd:element name="FMT_PurchaseOrderError">
+      <xsd:complexType>
+         <xsd:sequence>
+            <xsd:element name="standard" type="ExchangeFaultData" />
+            <xsd:element name="addition" type="DT_PurchaseOrder" />
+         </xsd:sequence>
+      </xsd:complexType>
+   </xsd:element>
+</xsd:schema>

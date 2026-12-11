@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: ExchangeLogData
+Bundle-SymbolicName: ExchangeLogData_fb4e22d31ced6c7ddc04cebdcac0af23
+Bundle-Version: 1.0.0
+SAP-BundleType: DataType
+SAP-NodeType: IFLMAP
+Import-Package: 
+Provide-Capability: datatype.ExchangeLogData_fb4e22d31ced6c7ddc04cebdcac
+ 0af23;version:Version="1.0.0"
+

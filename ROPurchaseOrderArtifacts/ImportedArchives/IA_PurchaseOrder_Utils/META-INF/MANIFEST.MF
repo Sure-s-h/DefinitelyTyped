@@ -1,0 +1,13 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: IA_PurchaseOrder_Utils
+Bundle-SymbolicName: IA_PurchaseOrder_Utils
+Bundle-Version: 1.0.3
+SAP-BundleType: ImportedArchives
+SAP-NodeType: IFLMAP
+Import-Package: 
+Provide-Capability: importedarchives.IA_PurchaseOrder_Utils;version:Vers
+ ion="1.0.3"
+Origin-Bundle-Name: IA_PurchaseOrder_Utils
+Origin-Bundle-SymbolicName: IA_PurchaseOrder_Utils
+

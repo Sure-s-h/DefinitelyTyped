@@ -1,0 +1,3 @@
+#Store metainfo properties
+#Fri Dec 11 11:47:11 UTC 2026
+description=Receives PO from S/4HANA, sets headers via script and maps to supplier format

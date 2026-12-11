@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: ExchangeFaultData
+Bundle-SymbolicName: ExchangeFaultData_75f749241655245f4d689f96d3c5172b
+Bundle-Version: 1.0.0
+SAP-BundleType: DataType
+SAP-NodeType: IFLMAP
+Import-Package: 
+Provide-Capability: datatype.ExchangeFaultData_75f749241655245f4d689f96d
+ 3c5172b;version:Version="1.0.0"
+

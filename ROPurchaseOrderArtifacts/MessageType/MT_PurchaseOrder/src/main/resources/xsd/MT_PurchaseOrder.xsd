@@ -1,0 +1,5 @@
+
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://releaseowl.com/po" targetNamespace="http://releaseowl.com/po">
+   <xsd:include schemaLocation="dt://schema?key=DT_PurchaseOrder|DT_PurchaseOrder" />
+   <xsd:element name="MT_PurchaseOrder" type="DT_PurchaseOrder" />
+</xsd:schema>

@@ -1,0 +1,11 @@
+
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://releaseowl.com/po" targetNamespace="http://releaseowl.com/po">
+   <xsd:complexType name="ExchangeLogData">
+      <xsd:sequence>
+         <xsd:element name="severity" type="xsd:string" minOccurs="0" />
+         <xsd:element name="text" type="xsd:string" />
+         <xsd:element name="url" type="xsd:string" minOccurs="0" />
+         <xsd:element name="id" type="xsd:string" minOccurs="0" />
+      </xsd:sequence>
+   </xsd:complexType>
+</xsd:schema>

@@ -1,0 +1,17 @@
+
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://releaseowl.com/po" targetNamespace="http://releaseowl.com/po">
+   <xsd:complexType name="DT_PurchaseOrder">
+      <xsd:annotation>
+         <xsd:documentation xml:lang="EN">
+         Purchase order header structure
+         </xsd:documentation>
+      </xsd:annotation>
+      <xsd:sequence>
+         <xsd:element name="PONumber" type="xsd:string" />
+         <xsd:element name="Vendor" type="xsd:string" />
+         <xsd:element name="PODate" type="xsd:date" />
+         <xsd:element name="Amount" type="xsd:decimal" />
+         <xsd:element name="Currency" type="xsd:string" />
+      </xsd:sequence>
+   </xsd:complexType>
+</xsd:schema>
