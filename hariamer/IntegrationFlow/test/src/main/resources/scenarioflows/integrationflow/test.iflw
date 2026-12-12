@@ -35,7 +35,7 @@
             </ifl:property>
             <ifl:property>
                 <key>allowedHeaderList</key>
-                <value/>
+                <value>{{contest}}</value>
             </ifl:property>
             <ifl:property>
                 <key>ServerTrace</key>
