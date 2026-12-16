@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: DT_PurchaseOrder_02
+Bundle-SymbolicName: DT_PurchaseOrder_02
+Bundle-Version: 1.0.1
+SAP-BundleType: DataType
+SAP-NodeType: IFLMAP
+Import-Package: 
+Provide-Capability: datatype.DT_PurchaseOrder_02;version:Version="1.0.1"
+
