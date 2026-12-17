@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: FMT_PurchaseOrderError_02
+Bundle-SymbolicName: FMT_PurchaseOrderError_02
+Bundle-Version: 1.0.0
+SAP-BundleType: FaultMessageType
+SAP-NodeType: IFLMAP
+Import-Package: 
+Provide-Capability: faultmessagetype.FMT_PurchaseOrderError_02;version:V
+ ersion="1.0.0"
+

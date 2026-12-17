@@ -1,0 +1,15 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: FL_PurchaseOrder_Functions_02
+Bundle-SymbolicName: FL_PurchaseOrder_Functions_02
+Bundle-Version: 1.0.0
+SAP-BundleType: FunctionLibraries
+SAP-NodeType: IFLMAP
+Import-Package: 
+Bundle-Activator: com.sap.xi.mapping.camel.FunctionLibraryBundleActivato
+ r
+Provide-Capability: functionlibraries.FL_PurchaseOrder_Functions_02;vers
+ ion:Version="1.0.0"
+Origin-Bundle-Name: FL_PurchaseOrder_Functions_02
+Origin-Bundle-SymbolicName: FL_PurchaseOrder_Functions_02
+
