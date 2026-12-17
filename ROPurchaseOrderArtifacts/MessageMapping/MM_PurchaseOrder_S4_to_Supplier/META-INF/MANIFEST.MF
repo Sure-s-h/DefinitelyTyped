@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: MM_PurchaseOrder_S4_to_Supplier
 Bundle-SymbolicName: MM_PurchaseOrder_S4_to_Supplier
-Bundle-Version: 1.0.4
+Bundle-Version: 1.0.5
 SAP-BundleType: MessageMapping
 SAP-NodeType: IFLMAP
 Import-Package: com.sap.esb.security,javax.jms,javax.jws,javax.wsdl,java

@@ -2,12 +2,12 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: SC_PurchaseOrder_Utils
 Bundle-SymbolicName: SC_PurchaseOrder_Utils
-Bundle-Version: 1.0.4
+Bundle-Version: 1.0.5
 SAP-BundleType: ScriptCollection
 SAP-NodeType: IFLMAP
 Import-Package: org.osgi.framework
 Provide-Capability: scriptcollection.SC_PurchaseOrder_Utils;version:Vers
- ion="1.0.4"
+ ion="1.0.5"
 Origin-Bundle-Name: SC_PurchaseOrder_Utils
 Origin-Bundle-SymbolicName: SC_PurchaseOrder_Utils
 
