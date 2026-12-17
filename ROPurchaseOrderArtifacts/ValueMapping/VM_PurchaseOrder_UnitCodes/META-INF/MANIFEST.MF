@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: VM_PurchaseOrder_UnitCodes
 Bundle-SymbolicName: VM_PurchaseOrder_UnitCodes
-Bundle-Version: 1.0.4
+Bundle-Version: 1.0.5
 SAP-BundleType: ValueMapping
 SAP-NodeType: IFLMAP
 Import-Package: com.sap.xi.mapping.camel.valmap

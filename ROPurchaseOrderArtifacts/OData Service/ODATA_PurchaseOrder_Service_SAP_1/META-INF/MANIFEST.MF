@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 SAP-RuntimeProfile: iflmap
 Bundle-SymbolicName: ODATA_PurchaseOrder_Service_SAP_1; singleton:=true
 Bundle-Name: ODATA_PurchaseOrder_Service
-Bundle-Version: 1.0.3
+Bundle-Version: 1.0.4
 Bundle-ManifestVersion: 2
 SAP-ArtifactTrait: 
 SAP-NodeType: IFLMAP
