@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" targetNamespace="http://releaseowl.com/pw/partner" xmlns="http://releaseowl.com/pw/partner" elementFormDefault="unqualified">
+  <xs:element name="PartnerOrder">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="OrderID" type="xs:string"/>
+        <xs:element name="OrderDate" type="xs:date"/>
+        <xs:element name="CustomerID" type="xs:string"/>
+        <xs:element name="Country" type="xs:string"/>
+        <xs:element name="Currency" type="xs:string"/>
+        <xs:element name="NetAmount" type="xs:decimal"/>
+        <xs:element name="Item" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ItemNo" type="xs:string"/>
+              <xs:element name="Material" type="xs:string"/>
+              <xs:element name="Quantity" type="xs:decimal"/>
+              <xs:element name="Unit" type="xs:string"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
