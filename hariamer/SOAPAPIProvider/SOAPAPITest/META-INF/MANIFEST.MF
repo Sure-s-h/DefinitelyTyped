@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: SOAPAPITest
 Bundle-SymbolicName: SOAPAPITest; singleton:=true
-Bundle-Version: 1.0.10
+Bundle-Version: 1.0.13
 SAP-BundleType: SOAPAPIProvider
 SAP-NodeType: IFLMAP
 SAP-RuntimeProfile: iflmap
