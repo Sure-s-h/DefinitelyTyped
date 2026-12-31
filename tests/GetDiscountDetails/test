@@ -1,0 +1,162 @@
+{
+  "createdBy" : "suresh.t@releaseowl.com",
+  "creationDate" : 1798722887042,
+  "lastModifiedBy" : "suresh.t@releaseowl.com",
+  "lastModifiedDate" : 1798722887042,
+  "id" : 3,
+  "name" : "test",
+  "description" : "test",
+  "testType" : "ALL_MESSAGES",
+  "projectId" : 39,
+  "envId" : 10,
+  "artifactId" : "GetDiscountDetails",
+  "artifactName" : "GetDiscountDetails",
+  "artifactVersion" : "1.0.22",
+  "roVersionId" : 99,
+  "protocol" : null,
+  "endPoint" : "https://devppu.it-cpi049-rt.cfapps.eu10-003.hana.ondemand.com/http/itemsdiscount",
+  "adapterType" : "HTTPS",
+  "address" : null,
+  "csrfProtected" : false,
+  "active" : true,
+  "flowExecStatus" : "COMPLETED",
+  "expectedMessages" : [ {
+    "id" : 9,
+    "mplId" : "AGs2Utpwv_9n_yVqniPcx3Ch_b0K",
+    "runId" : "AGs2UtqdzueBk-lFFS4255oHkM1C",
+    "modelStepId" : "MessageFlow_4",
+    "messageType" : "INPUT",
+    "messageFormat" : "TEXT",
+    "mimeType" : "application/octet-stream",
+    "payloadSize" : "142",
+    "message" : "name,type,price\r\napple,fruit,20",
+    "activityName" : "logAdapterProcessing",
+    "stepName" : "HTTPS",
+    "childCount" : 2,
+    "traceId" : "1052",
+    "branchId" : "1",
+    "camelSplitIndex" : "",
+    "camelMulticastIndex" : "",
+    "headerProps" : [ {
+      "name" : "CamelHttpUrl",
+      "value" : "http://devppu.it-cpi049-rt.cfapps.eu10-003.hana.ondemand.com/http/itemsdiscount",
+      "propertyType" : "HEADER_PROPERTY"
+    }, {
+      "name" : "CamelHttpPath",
+      "value" : "",
+      "propertyType" : "HEADER_PROPERTY"
+    } ],
+    "exchangeProps" : [ ],
+    "uniqueKeyFromData" : "MessageFlow_4"
+  }, {
+    "id" : 10,
+    "mplId" : "AGs2Utpwv_9n_yVqniPcx3Ch_b0K",
+    "runId" : "AGs2UtqdzueBk-lFFS4255oHkM1C",
+    "modelStepId" : "CallActivity_5",
+    "messageType" : "OUTPUT",
+    "messageFormat" : "TEXT",
+    "mimeType" : "application/octet-stream",
+    "payloadSize" : "31",
+    "message" : "name,type,price\r\napple,fruit,20",
+    "activityName" : "processExchange",
+    "stepName" : "CSV to XML Converter 1",
+    "childCount" : 3,
+    "traceId" : "1053",
+    "branchId" : "1",
+    "camelSplitIndex" : "",
+    "camelMulticastIndex" : "",
+    "headerProps" : [ {
+      "name" : "CamelHttpUrl",
+      "value" : "http://devppu.it-cpi049-rt.cfapps.eu10-003.hana.ondemand.com/http/itemsdiscount",
+      "propertyType" : "HEADER_PROPERTY"
+    }, {
+      "name" : "CamelHttpPath",
+      "value" : "",
+      "propertyType" : "HEADER_PROPERTY"
+    } ],
+    "exchangeProps" : [ {
+      "name" : "SAP_InboundMessageSizeInKB",
+      "value" : "1",
+      "propertyType" : "EXCHANGE_PROPERTY"
+    }, {
+      "name" : "SAP_InboundAttachmentsSizeInKB",
+      "value" : "0",
+      "propertyType" : "EXCHANGE_PROPERTY"
+    } ],
+    "uniqueKeyFromData" : "CallActivity_5"
+  }, {
+    "id" : 11,
+    "mplId" : "AGs2Utpwv_9n_yVqniPcx3Ch_b0K",
+    "runId" : "AGs2UtqdzueBk-lFFS4255oHkM1C",
+    "modelStepId" : "CallActivity_90",
+    "messageType" : "OUTPUT",
+    "messageFormat" : "XML",
+    "mimeType" : "application/octet-stream",
+    "payloadSize" : "119",
+    "message" : "<?xml version='1.0' encoding='UTF-8'?><Items><Item><name>apple</name><type>fruit</type><price>20</price></Item></Items>",
+    "activityName" : "processExchange",
+    "stepName" : "Message Mapping 1",
+    "childCount" : 4,
+    "traceId" : "1054",
+    "branchId" : "1",
+    "camelSplitIndex" : "",
+    "camelMulticastIndex" : "",
+    "headerProps" : [ {
+      "name" : "CamelHttpUrl",
+      "value" : "http://devppu.it-cpi049-rt.cfapps.eu10-003.hana.ondemand.com/http/itemsdiscount",
+      "propertyType" : "HEADER_PROPERTY"
+    }, {
+      "name" : "CamelHttpPath",
+      "value" : "",
+      "propertyType" : "HEADER_PROPERTY"
+    } ],
+    "exchangeProps" : [ {
+      "name" : "SAP_InboundMessageSizeInKB",
+      "value" : "1",
+      "propertyType" : "EXCHANGE_PROPERTY"
+    }, {
+      "name" : "SAP_InboundAttachmentsSizeInKB",
+      "value" : "0",
+      "propertyType" : "EXCHANGE_PROPERTY"
+    } ],
+    "uniqueKeyFromData" : "CallActivity_90"
+  }, {
+    "id" : 12,
+    "mplId" : "AGs2Utpwv_9n_yVqniPcx3Ch_b0K",
+    "runId" : "AGs2UtqdzueBk-lFFS4255oHkM1C",
+    "modelStepId" : "EndEvent_2",
+    "messageType" : "OUTPUT",
+    "messageFormat" : "XML",
+    "mimeType" : "application/octet-stream",
+    "payloadSize" : "142",
+    "message" : "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Items><Item><name>apple</name><type>fruit</type><price>20</price><discount>2</discount></Item></Items>",
+    "activityName" : "processExchange",
+    "stepName" : "End",
+    "childCount" : 5,
+    "traceId" : "1055",
+    "branchId" : "1",
+    "camelSplitIndex" : "",
+    "camelMulticastIndex" : "",
+    "headerProps" : [ {
+      "name" : "CamelHttpUrl",
+      "value" : "http://devppu.it-cpi049-rt.cfapps.eu10-003.hana.ondemand.com/http/itemsdiscount",
+      "propertyType" : "HEADER_PROPERTY"
+    }, {
+      "name" : "CamelHttpPath",
+      "value" : "",
+      "propertyType" : "HEADER_PROPERTY"
+    } ],
+    "exchangeProps" : [ {
+      "name" : "SAP_InboundMessageSizeInKB",
+      "value" : "1",
+      "propertyType" : "EXCHANGE_PROPERTY"
+    }, {
+      "name" : "SAP_InboundAttachmentsSizeInKB",
+      "value" : "0",
+      "propertyType" : "EXCHANGE_PROPERTY"
+    } ],
+    "uniqueKeyFromData" : "EndEvent_2"
+  } ],
+  "mockRun" : false,
+  "testSuiteName" : ""
+}
