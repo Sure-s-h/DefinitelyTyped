@@ -2,7 +2,7 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: DiscountMapping
 Bundle-SymbolicName: DiscountMapping
-Bundle-Version: 1.0.20
+Bundle-Version: 1.0.21
 SAP-BundleType: MessageMapping
 SAP-NodeType: IFLMAP
 Import-Package: com.sap.esb.security,javax.jms,javax.jws,javax.wsdl,java
