@@ -1,5 +1,0 @@
-#Store metainfo properties
-#Sat Jan 02 07:22:26 UTC 2027
-description=
-source=ApplicationAutoscaler
-target=AmazonDynamoDB
